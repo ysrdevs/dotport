@@ -180,7 +180,7 @@ way; the addresses in them are from the ranges set aside for examples.
 | `DOTPORT_CAPTURE_DELAY=<seconds>` | How long after starting a picture is taken |
 | `DOTPORT_SELECT=<app name>` or `all` | Whose page such a picture shows |
 | `DOTPORT_RANGE=today` or `week` | The range it shows |
-| `DOTPORT_SCROLL=<points>` | How far down the page it is scrolled |
+| `DOTPORT_SCROLL=0…1` | How far down the page it is scrolled |
 | `DOTPORT_SIZE=760x480` | The window's size in such a picture |
 | `DOTPORT_BACKDROP=none` | The picture with nothing behind the window |
 | `DOTPORT_NOW=2026-12-06T21:40:00` | The time a made-up Mac thinks it is |
